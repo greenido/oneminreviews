@@ -219,7 +219,7 @@
     "city": "",
     "cuisine": "Burger",
     "stats": {
-      "likes": 594,
+      "likes": 595,
       "comments": 16,
       "shares": 112
     }
@@ -264,7 +264,7 @@
     "city": "",
     "cuisine": "Pizza",
     "stats": {
-      "likes": 136,
+      "likes": 137,
       "comments": 19,
       "shares": 16
     }
@@ -386,7 +386,7 @@
     "stats": {
       "likes": 122,
       "comments": 16,
-      "shares": 13
+      "shares": 14
     }
   },
   {
@@ -504,7 +504,7 @@
     "city": "",
     "cuisine": "Burger",
     "stats": {
-      "likes": 226,
+      "likes": 228,
       "comments": 18,
       "shares": 12
     }
